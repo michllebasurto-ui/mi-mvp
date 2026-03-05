@@ -1,0 +1,75 @@
+{
+  "hero": {
+    "title": "Construye el futuro con IA",
+    "subtitle": "La plataforma all-in-one que potencia a tu equipo con inteligencia artificial, automatización y analítica en tiempo real.",
+    "buttonText": "Comenzar gratis →",
+    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop"
+  },
+  "features": [
+    {
+      "title": "Automatización Inteligente",
+      "description": "Flujos de trabajo que se adaptan y aprenden de tu equipo. Reduce tareas repetitivas hasta un 80% con nuestro motor de IA.",
+      "icon": "⚡"
+    },
+    {
+      "title": "Analítica en Tiempo Real",
+      "description": "Dashboards dinámicos con métricas que importan. Toma decisiones basadas en datos, no en suposiciones.",
+      "icon": "📊"
+    },
+    {
+      "title": "Seguridad Enterprise",
+      "description": "Cifrado end-to-end, cumplimiento SOC 2 y autenticación multi-factor. Tu información siempre protegida.",
+      "icon": "🔒"
+    },
+    {
+      "title": "Integraciones Nativas",
+      "description": "Conecta con más de 200 herramientas: Slack, Notion, Jira, GitHub, Figma y muchas más. Sin código, sin fricciones.",
+      "icon": "🔗"
+    },
+    {
+      "title": "Colaboración sin Límites",
+      "description": "Edición en tiempo real, comentarios contextuales y espacios de trabajo compartidos para equipos distribuidos.",
+      "icon": "🤝"
+    },
+    {
+      "title": "Soporte 24/7",
+      "description": "Equipo humano + IA disponible las 24 horas. Tiempo promedio de respuesta: menos de 2 minutos.",
+      "icon": "💬"
+    }
+  ],
+  "gallery": [
+    "https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?q=80&w=800&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=800&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=800&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=800&auto=format&fit=crop"
+  ],
+  "testimonials": [
+    {
+      "quote": "Implementamos la plataforma en 3 días y ya vimos un aumento del 40% en la productividad de nuestro equipo. Simplemente transformador.",
+      "author": "María González",
+      "role": "CTO en TechVentures"
+    },
+    {
+      "quote": "La mejor inversión que hemos hecho este año. La automatización nos ahorró más de 200 horas mensuales en tareas operativas.",
+      "author": "Carlos Ruiz",
+      "role": "Director de Operaciones en ScaleUp"
+    },
+    {
+      "quote": "El soporte es increíble. Cada vez que tuvimos una duda, la resolvieron en minutos. Se nota que les importa el cliente.",
+      "author": "Ana Martínez",
+      "role": "Product Manager en InnovateCo"
+    }
+  ],
+  "footer": {
+    "text": "© 2026 Platform Inc. Todos los derechos reservados.",
+    "links": [
+      { "label": "Inicio", "url": "#" },
+      { "label": "Servicios", "url": "#services" },
+      { "label": "Precios", "url": "#pricing" },
+      { "label": "Contacto", "url": "#contact" },
+      { "label": "Privacidad", "url": "#privacy" }
+    ]
+  }
+}
